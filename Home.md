@@ -2,4 +2,4 @@ Welcome to the my-planner wiki!
 
 
 Índice:
-- Modelo de información del aplicativo
+- Vista de información del aplicativo
